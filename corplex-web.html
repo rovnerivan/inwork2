@@ -1,0 +1,1581 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corplex | Cartelería Personalizada & Diseño Industrial · NEA, Argentina</title>
+    <meta name="description" content="Corplex S.A.S. — Studio de diseño industrial. Cartelería personalizada NEA, placas decorativas industriales, ornamentación industrial y diseño a medida para negocios. Grupo Raush, Fontana, Chaco." />
+    <meta name="keywords" content="cartelería personalizada NEA, placas decorativas industriales, diseño a medida para negocios, ornamentación industrial, letras corpóreas Chaco, paneles decorativos NEA, señalética comercial Argentina" />
+    <meta name="author" content="Corplex S.A.S." />
+    <link rel="canonical" href="https://corplex.com.ar" />
+    <link rel="icon" type="image/jpeg" href="./logocorplex.jpg" />
+
+    <meta property="og:title" content="Corplex | Cartelería & Diseño Industrial a Medida" />
+    <meta property="og:description" content="Studio de diseño industrial. Cartelería personalizada, placas decorativas y ornamentación a medida para negocios del NEA y toda Argentina." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Corplex S.A.S.",
+      "description": "Studio de diseño industrial. Cartelería personalizada, placas decorativas y ornamentación a medida.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fontana",
+        "addressRegion": "Chaco",
+        "addressCountry": "AR"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Grupo Raush"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+      /* ============================================
+         NUEVA PALETA DE COLORES - CORPLEX STUDIO
+         Basada en el logo: degradado azul creativo
+         ============================================ */
+      :root {
+        /* Colores principales - Inspirados en el logo */
+        --primary-hue: 215;
+        --primary: 215 92% 55%;        /* Azul vibrante creativo */
+        --primary-light: 200 85% 65%;  /* Azul claro degradado */
+        --primary-dark: 225 75% 35%;   /* Azul navy profundo */
+        
+        /* Fondo - Dark mode creativo (no industrial) */
+        --background: 225 25% 8%;      /* Navy muy oscuro */
+        --background-alt: 225 20% 12%; /* Secondary */
+        --card: 225 20% 14%;           /* Cards */
+        
+        /* Textos */
+        --foreground: 210 40% 92%;
+        --muted: 215 15% 55%;
+        
+        /* Bordes y acentos */
+        --border: 220 18% 22%;
+        --ring: 215 92% 55%;
+        
+        /* Gradiente signature */
+        --gradient-start: hsl(200, 85%, 65%);
+        --gradient-end: hsl(225, 75%, 35%);
+        
+        /* Tipografía */
+        --font-display: 'Space Grotesk', sans-serif;
+        --font-body: 'Inter', sans-serif;
+      }
+
+      /* ============================================
+         RESET & BASE
+         ============================================ */
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background-color: hsl(var(--background));
+        color: hsl(var(--foreground));
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-display);
+        font-weight: 700;
+        line-height: 1.1;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        transition: all 0.3s ease;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      /* ============================================
+         UTILIDADES
+         ============================================ */
+      .text-gradient {
+        background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .section-padding {
+        padding: 80px 24px;
+      }
+
+      @media (min-width: 768px) {
+        .section-padding {
+          padding: 120px 96px;
+        }
+      }
+
+      .max-w-7xl {
+        max-width: 1280px;
+        margin: 0 auto;
+      }
+
+      .max-w-2xl {
+        max-width: 672px;
+      }
+
+      .max-w-xs {
+        max-width: 320px;
+      }
+
+      /* ============================================
+         NAVBAR
+         ============================================ */
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 50;
+        transition: all 0.3s ease;
+        background: transparent;
+      }
+
+      .navbar.scrolled {
+        background: hsla(var(--background), 0.95);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid hsl(var(--border));
+      }
+
+      .navbar-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 24px;
+      }
+
+      @media (min-width: 1024px) {
+        .navbar-content {
+          padding: 16px 96px;
+        }
+      }
+
+      .navbar-logo img {
+        height: 32px;
+        filter: brightness(0) invert(1);
+      }
+
+      .navbar-nav {
+        display: none;
+        align-items: center;
+        gap: 32px;
+      }
+
+      @media (min-width: 768px) {
+        .navbar-nav {
+          display: flex;
+        }
+      }
+
+      .navbar-link {
+        font-size: 14px;
+        font-family: var(--font-body);
+        color: hsl(0 0% 80%);
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: color 0.3s ease;
+      }
+
+      .navbar-link:hover {
+        color: hsl(0 0% 95%);
+      }
+
+      .navbar-cta {
+        background: hsl(var(--primary));
+        color: hsl(225 25% 5%);
+        padding: 8px 20px;
+        font-family: var(--font-display);
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: opacity 0.3s ease;
+      }
+
+      .navbar-cta:hover {
+        opacity: 0.9;
+      }
+
+      /* Mobile menu toggle */
+      .mobile-toggle {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 4px;
+      }
+
+      @media (min-width: 768px) {
+        .mobile-toggle {
+          display: none;
+        }
+      }
+
+      .mobile-toggle span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: hsl(var(--foreground));
+        transition: all 0.3s ease;
+      }
+
+      .mobile-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+      }
+
+      .mobile-toggle.active span:nth-child(2) {
+        opacity: 0;
+      }
+
+      .mobile-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+      }
+
+      .mobile-menu {
+        display: none;
+        background: hsl(var(--background));
+        border-bottom: 1px solid hsl(var(--border));
+        padding: 24px;
+      }
+
+      .mobile-menu.active {
+        display: block;
+      }
+
+      .mobile-menu a {
+        display: block;
+        padding: 12px 0;
+        font-size: 14px;
+        font-family: var(--font-body);
+        color: hsl(var(--muted));
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      /* ============================================
+         HERO SECTION
+         ============================================ */
+      .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+      }
+
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+      }
+
+      .hero-bg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, 
+          hsl(var(--background)) 0%, 
+          hsla(var(--background), 0.9) 40%, 
+          hsla(var(--background), 0.5) 70%, 
+          hsla(var(--background), 0.2) 100%
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 10;
+        max-width: 800px;
+        animation: fadeUp 0.8s ease 0.3s forwards;
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      .hero-label {
+        font-family: var(--font-display);
+        font-size: 14px;
+        color: hsl(200, 90%, 70%);
+        text-transform: uppercase;
+        letter-spacing: 0.3em;
+        margin-bottom: 16px;
+        text-shadow: 0 2px 4px hsla(0, 0%, 0%, 0.5);
+      }
+
+      .hero-title {
+        font-size: 48px;
+        line-height: 0.95;
+        margin-bottom: 24px;
+        color: hsl(0 0% 100%);
+      }
+
+      .hero-title .text-gradient {
+        background: linear-gradient(135deg, hsl(200, 90%, 70%), hsl(220, 85%, 60%));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        filter: drop-shadow(0 0 20px hsla(215, 92%, 55%, 0.5));
+      }
+
+      @media (min-width: 768px) {
+        .hero-title {
+          font-size: 72px;
+        }
+      }
+
+      .hero-text {
+        font-size: 18px;
+        color: hsl(0 0% 90%);
+        max-width: 560px;
+        margin-bottom: 40px;
+        line-height: 1.6;
+        text-shadow: 0 2px 4px hsla(0, 0%, 0%, 0.3);
+      }
+
+      @media (min-width: 768px) {
+        .hero-text {
+          font-size: 20px;
+        }
+      }
+
+      .hero-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .btn-primary {
+        background: hsl(var(--primary));
+        color: hsl(225 25% 5%);
+        padding: 16px 32px;
+        font-family: var(--font-display);
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: opacity 0.3s ease;
+      }
+
+      .btn-primary:hover {
+        opacity: 0.9;
+      }
+
+      .btn-outline {
+        border: 1px solid hsl(0 0% 80%);
+        color: hsl(0 0% 95%);
+        padding: 16px 32px;
+        font-family: var(--font-display);
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        transition: all 0.3s ease;
+      }
+
+      .btn-outline:hover {
+        border-color: hsl(var(--primary));
+        color: hsl(var(--primary));
+      }
+
+      .hero-scroll {
+        position: absolute;
+        bottom: 32px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 10;
+        animation: bounce 2s infinite;
+      }
+
+      .hero-scroll div {
+        width: 20px;
+        height: 32px;
+        border: 1px solid hsl(0 0% 60%);
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        padding-top: 6px;
+      }
+
+      .hero-scroll div::before {
+        content: '';
+        width: 4px;
+        height: 8px;
+        background: hsl(200, 90%, 70%);
+        border-radius: 2px;
+      }
+
+      @keyframes bounce {
+        0%, 100% { transform: translateX(-50%) translateY(0); }
+        50% { transform: translateX(-50%) translateY(8px); }
+      }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* ============================================
+         ABOUT SECTION
+         ============================================ */
+      .about {
+        background: hsl(var(--background-alt));
+      }
+
+      .about-grid {
+        display: grid;
+        gap: 64px;
+      }
+
+      @media (min-width: 1024px) {
+        .about-grid {
+          grid-template-columns: 1fr 1fr;
+          align-items: center;
+        }
+      }
+
+      .about-label {
+        font-family: var(--font-display);
+        font-size: 14px;
+        color: hsl(200, 90%, 70%);
+        text-transform: uppercase;
+        letter-spacing: 0.3em;
+        margin-bottom: 16px;
+      }
+
+      .about-title {
+        font-size: 36px;
+        line-height: 1.2;
+        margin-bottom: 24px;
+        color: hsl(0 0% 95%);
+      }
+
+      @media (min-width: 768px) {
+        .about-title {
+          font-size: 48px;
+        }
+      }
+
+      .about-text {
+        color: hsl(0 0% 80%);
+        font-size: 16px;
+        line-height: 1.8;
+      }
+
+      .about-text strong {
+        color: hsl(0 0% 95%);
+      }
+
+      .about-images {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .about-main-img {
+        overflow: hidden;
+      }
+
+      .about-main-img img {
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+
+      .about-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .stat-card {
+        background: hsl(var(--card));
+        border: 1px solid hsl(var(--border));
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s ease, border-color 0.3s ease;
+      }
+
+      .stat-card:hover {
+        transform: translateY(-4px);
+        border-color: hsla(var(--primary), 0.3);
+      }
+
+      .stat-value {
+        font-family: var(--font-display);
+        font-size: 24px;
+        font-weight: 700;
+        color: hsl(200, 90%, 70%);
+        margin-bottom: 4px;
+      }
+
+      @media (min-width: 768px) {
+        .stat-value {
+          font-size: 32px;
+        }
+      }
+
+      .stat-label {
+        font-size: 12px;
+        color: hsl(0 0% 75%);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+
+      /* ============================================
+         SERVICES SECTION
+         ============================================ */
+      .services-header {
+        text-align: center;
+        margin-bottom: 64px;
+        max-width: 672px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .services-label {
+        font-family: var(--font-display);
+        font-size: 14px;
+        color: hsl(200, 90%, 70%);
+        text-transform: uppercase;
+        letter-spacing: 0.3em;
+        margin-bottom: 16px;
+      }
+
+      .services-title {
+        font-size: 36px;
+        margin-bottom: 16px;
+        color: hsl(0 0% 95%);
+      }
+
+      @media (min-width: 768px) {
+        .services-title {
+          font-size: 48px;
+        }
+      }
+
+      .services-text {
+        color: hsl(0 0% 85%);
+        font-size: 16px;
+      }
+
+      .services-grid {
+        display: grid;
+        gap: 24px;
+      }
+
+      @media (min-width: 768px) {
+        .services-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      .service-card {
+        background: hsl(var(--card));
+        border: 1px solid hsl(var(--border));
+        padding: 40px;
+        transition: all 0.3s ease;
+      }
+
+      .service-card:hover {
+        border-color: hsla(var(--primary), 0.3);
+        transform: translateY(-4px);
+      }
+
+      .service-icon {
+        width: 32px;
+        height: 32px;
+        color: hsl(var(--primary));
+        margin-bottom: 24px;
+      }
+
+      .service-title {
+        font-size: 24px;
+        margin-bottom: 12px;
+        color: hsl(0 0% 95%);
+      }
+
+      .service-text {
+        color: hsl(0 0% 80%);
+        font-size: 16px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+      }
+
+      .service-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .service-tag {
+        font-size: 12px;
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: hsl(200, 85%, 70%);
+        background: hsla(200, 85%, 70%, 0.1);
+        padding: 4px 12px;
+      }
+
+      /* ============================================
+         PROJECTS SECTION
+         ============================================ */
+      .projects {
+        background: hsl(var(--background-alt));
+      }
+
+      .projects-header {
+        text-align: center;
+        margin-bottom: 64px;
+        max-width: 672px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .projects-label {
+        font-family: var(--font-display);
+        font-size: 14px;
+        color: hsl(200, 90%, 70%);
+        text-transform: uppercase;
+        letter-spacing: 0.3em;
+        margin-bottom: 16px;
+      }
+
+      .projects-title {
+        font-size: 36px;
+        margin-bottom: 16px;
+        color: hsl(0 0% 95%);
+      }
+
+      @media (min-width: 768px) {
+        .projects-title {
+          font-size: 48px;
+        }
+      }
+
+      .projects-text {
+        color: hsl(0 0% 85%);
+        font-size: 16px;
+      }
+
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .projects-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 16px;
+        }
+      }
+
+      .project-card {
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+      }
+
+      .project-card.span-2 {
+        grid-column: span 2;
+      }
+
+      @media (min-width: 768px) {
+        .project-card.span-2 {
+          grid-column: span 2;
+        }
+      }
+
+      .project-image {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        transition: transform 0.7s ease;
+      }
+
+      .project-card.wide .project-image {
+        aspect-ratio: 16/9;
+      }
+
+      .project-card:hover .project-image {
+        transform: scale(1.1);
+      }
+
+      .project-overlay {
+        position: absolute;
+        inset: 0;
+        background: hsla(225, 25%, 5%, 0);
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: flex-end;
+        padding: 24px;
+      }
+
+      .project-card:hover .project-overlay {
+        background: hsla(225, 25%, 5%, 0.85);
+      }
+
+      .project-info {
+        transform: translateY(16px);
+        opacity: 0;
+        transition: all 0.3s ease;
+      }
+
+      .project-card:hover .project-info {
+        transform: translateY(0);
+        opacity: 1;
+      }
+
+      .project-category {
+        font-size: 12px;
+        font-family: var(--font-display);
+        color: hsl(200, 90%, 70%);
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        text-shadow: 0 2px 4px hsla(0, 0%, 0%, 0.5);
+      }
+
+      .project-title {
+        font-size: 18px;
+        margin-top: 4px;
+        color: hsl(0 0% 100%);
+        text-shadow: 0 2px 4px hsla(0, 0%, 0%, 0.5);
+      }
+
+      /* ============================================
+         CONTACT SECTION
+         ============================================ */
+      .contact-header {
+        text-align: center;
+        margin-bottom: 64px;
+        max-width: 672px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .contact-label {
+        font-family: var(--font-display);
+        font-size: 14px;
+        color: hsl(200, 90%, 70%);
+        text-transform: uppercase;
+        letter-spacing: 0.3em;
+        margin-bottom: 16px;
+      }
+
+      .contact-title {
+        font-size: 36px;
+        margin-bottom: 16px;
+        color: hsl(0 0% 95%);
+      }
+
+      @media (min-width: 768px) {
+        .contact-title {
+          font-size: 48px;
+        }
+      }
+
+      .contact-text {
+        color: hsl(0 0% 85%);
+        font-size: 16px;
+      }
+
+      .contact-layout {
+        display: grid;
+        gap: 48px;
+      }
+
+      @media (min-width: 1024px) {
+        .contact-layout {
+          grid-template-columns: 2fr 3fr;
+        }
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .contact-icon {
+        width: 40px;
+        height: 40px;
+        background: hsl(var(--card));
+        border: 1px solid hsl(var(--border));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      .contact-icon svg {
+        width: 16px;
+        height: 16px;
+        color: hsl(var(--primary));
+      }
+
+      .contact-item-label {
+        font-size: 12px;
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: hsl(0 0% 70%);
+        margin-bottom: 4px;
+      }
+
+      .contact-item-value {
+        font-size: 14px;
+        color: hsl(0 0% 90%);
+      }
+
+      .contact-note {
+        padding-top: 24px;
+        border-top: 1px solid hsl(var(--border));
+      }
+
+      .contact-note p {
+        font-size: 14px;
+        color: hsl(0 0% 75%);
+        line-height: 1.6;
+      }
+
+      .contact-note strong {
+        color: hsl(0 0% 95%);
+      }
+
+      /* Form */
+      .contact-form {
+        background: hsl(var(--card));
+        border: 1px solid hsl(var(--border));
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      @media (min-width: 768px) {
+        .contact-form {
+          padding: 40px;
+        }
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .form-label {
+        font-size: 12px;
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: hsl(0 0% 75%);
+        margin-bottom: 8px;
+      }
+
+      .form-input,
+      .form-select,
+      .form-textarea {
+        background: hsl(var(--background-alt));
+        border: 1px solid hsl(var(--border));
+        padding: 12px 16px;
+        font-size: 14px;
+        font-family: var(--font-body);
+        color: hsl(0 0% 90%);
+        transition: border-color 0.3s ease;
+      }
+
+      .form-input::placeholder,
+      .form-textarea::placeholder {
+        color: hsl(0 0% 60%);
+      }
+
+      .form-input:focus,
+      .form-select:focus,
+      .form-textarea:focus {
+        outline: none;
+        border-color: hsl(var(--primary));
+      }
+
+      .form-textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+
+      .form-submit {
+        background: hsl(var(--primary));
+        color: hsl(225 25% 5%);
+        padding: 16px;
+        font-family: var(--font-display);
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        border: none;
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+      }
+
+      .form-submit:hover {
+        opacity: 0.9;
+      }
+
+      /* ============================================
+         FOOTER
+         ============================================ */
+      .footer {
+        border-top: 1px solid hsl(var(--border));
+      }
+
+      .footer-content {
+        padding: 48px 24px;
+        display: grid;
+        gap: 32px;
+      }
+
+      @media (min-width: 768px) {
+        .footer-content {
+          grid-template-columns: repeat(3, 1fr);
+          padding: 48px 96px;
+        }
+      }
+
+      .footer-logo img {
+        height: 28px;
+        filter: brightness(0) invert(1);
+        margin-bottom: 12px;
+      }
+
+      .footer-text {
+        font-size: 12px;
+        color: hsl(0 0% 75%);
+        line-height: 1.6;
+        max-width: 280px;
+      }
+
+      .footer-nav-title,
+      .footer-services-title {
+        font-size: 12px;
+        font-family: var(--font-display);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: hsl(0 0% 70%);
+        margin-bottom: 8px;
+      }
+
+      .footer-nav a,
+      .footer-services span {
+        display: block;
+        font-size: 14px;
+        color: hsl(0 0% 75%);
+        margin-bottom: 4px;
+        transition: color 0.3s ease;
+      }
+
+      .footer-nav a:hover {
+        color: hsl(var(--primary));
+      }
+
+      .footer-bottom {
+        border-top: 1px solid hsl(var(--border));
+        margin-top: 32px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        text-align: center;
+      }
+
+      @media (min-width: 768px) {
+        .footer-bottom {
+          flex-direction: row;
+          justify-content: space-between;
+          text-align: left;
+        }
+      }
+
+      .footer-copyright {
+        font-size: 12px;
+        color: hsl(0 0% 70%);
+      }
+
+      /* ============================================
+         SVG ICONS
+         ============================================ */
+      .icon {
+        width: 1em;
+        height: 1em;
+        stroke: currentColor;
+        stroke-width: 1.5;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="navbar-content">
+        <a href="#inicio" class="navbar-logo">
+          <img src="./logocorplex.jpg" alt="Corplex - Studio de Diseño Industrial" />
+        </a>
+        <div class="navbar-nav">
+          <a href="#inicio" class="navbar-link">Inicio</a>
+          <a href="#nosotros" class="navbar-link">Nosotros</a>
+          <a href="#servicios" class="navbar-link">Servicios</a>
+          <a href="#proyectos" class="navbar-link">Proyectos</a>
+          <a href="#contacto" class="navbar-link">Contacto</a>
+          <a href="#contacto" class="navbar-cta">Cotizar</a>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg">
+        <img src="./src/assets/hero-laser.jpg" alt="Corte láser de metal - Corplex Studio" loading="eager" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="section-padding">
+        <div class="hero-content">
+          <p class="hero-label">Studio de diseño industrial</p>
+          <h1 class="hero-title">
+            Tu marca,<br />
+            <span class="text-gradient">en metal.</span>
+          </h1>
+          <p class="hero-text">
+            Diseñamos y fabricamos cartelería personalizada, placas decorativas
+            y ornamentación a medida para negocios que quieren destacar.
+            Creatividad industrial con identidad propia.
+          </p>
+          <div class="hero-buttons">
+            <a href="#proyectos" class="btn-primary">Ver Portfolio</a>
+            <a href="#contacto" class="btn-outline">Consultar Proyecto</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div></div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="nosotros" class="section-padding about">
+      <div class="max-w-7xl">
+        <div class="about-grid">
+          <div>
+            <p class="about-label">Nuestra Historia</p>
+            <h2 class="about-title">
+              Creatividad con<br />
+              <span class="text-gradient">ADN industrial</span>
+            </h2>
+            <div class="about-text">
+              <p>
+                Corplex nace como el brazo creativo del grupo Raush — una familia con
+                más de 50 años en la industria metalmecánica del NEA. Mientras
+                <strong>Industrias Raush</strong> se especializa
+                en componentes industriales de alta complejidad, Corplex canaliza esa
+                experiencia hacia algo diferente: <strong>diseño con propósito</strong>.
+              </p>
+              <br />
+              <p>
+                Fundada por <strong>Germán Raush</strong>, tercera
+                generación de la familia, Corplex combina la precisión de la maquinaria
+                industrial con una mirada fresca y contemporánea. No somos una fábrica
+                tradicional — somos un <strong>estudio de diseño
+                industrial</strong> que piensa cada pieza como una obra con identidad.
+              </p>
+              <br />
+              <p>
+                Desde cartelería para locales comerciales hasta paneles ornamentales para
+                arquitectura, cada proyecto pasa por un proceso de consultoría creativa
+                donde diseñamos junto al cliente la solución perfecta para su espacio.
+              </p>
+            </div>
+          </div>
+          <div class="about-images">
+            <div class="about-main-img">
+              <img src="./src/assets/about-studio.jpg" alt="Proceso de diseño en el estudio Corplex" loading="lazy" />
+            </div>
+            <div class="about-stats">
+              <div class="stat-card">
+                <div class="stat-value">3ra</div>
+                <div class="stat-label">Generación</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">+50</div>
+                <div class="stat-label">Años de respaldo</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">100%</div>
+                <div class="stat-label">A medida</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="servicios" class="section-padding">
+      <div class="max-w-7xl">
+        <div class="services-header">
+          <p class="services-label">Lo que hacemos</p>
+          <h2 class="services-title">
+            Del concepto <span class="text-gradient">al metal</span>
+          </h2>
+          <p class="services-text">
+            Combinamos consultoría creativa con fabricación industrial.
+            Pensamos como diseñadores, producimos como ingenieros.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor"/>
+              <path d="M12 18C15.3137 18 18 15.3137 18 12C18 8.68629 15.3137 6 12 6C8.68629 6 6 8.68629 6 12C6 15.3137 8.68629 18 12 18Z" fill="currentColor" fill-opacity="0.1"/>
+              <circle cx="12" cy="12" r="3" fill="currentColor"/>
+            </svg>
+            <h3 class="service-title">Diseño a Medida</h3>
+            <p class="service-text">
+              Cada proyecto comienza con una consultoría creativa. Diseñamos junto a vos la pieza perfecta para tu espacio: forma, material, acabado y montaje.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Consultoría</span>
+              <span class="service-tag">Prototipado</span>
+              <span class="service-tag">Renders 3D</span>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor"/>
+              <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor"/>
+              <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor"/>
+              <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor"/>
+            </svg>
+            <h3 class="service-title">Cartelería & Señalética</h3>
+            <p class="service-text">
+              Letras corpóreas, carteles retroiluminados, placas de numeración y señalética comercial. Tu marca materializada en metal con terminación premium.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Letras corpóreas</span>
+              <span class="service-tag">Backlit</span>
+              <span class="service-tag">Placas</span>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor"/>
+            </svg>
+            <h3 class="service-title">Ornamentación & Paneles</h3>
+            <p class="service-text">
+              Paneles decorativos, divisores de ambiente, revestimientos y piezas artísticas. Diseños geométricos, florales o custom cortados con láser de precisión.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Fachadas</span>
+              <span class="service-tag">Interiores</span>
+              <span class="service-tag">Arte</span>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card">
+            <svg class="service-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 8H16V4H20V8Z" stroke="currentColor"/>
+              <path d="M20 12H16V16H20V12Z" stroke="currentColor"/>
+              <path d="M8 20H4V16H8V20Z" stroke="currentColor"/>
+              <path d="M8 12H4V8H8V12Z" stroke="currentColor"/>
+              <path d="M12 2V22" stroke="currentColor"/>
+            </svg>
+            <h3 class="service-title">Producción Industrial</h3>
+            <p class="service-text">
+              Respaldados por la capacidad productiva de Industrias Raush: corte láser, plasma y plegado CNC. Escalamos de prototipos a series completas.
+            </p>
+            <div class="service-tags">
+              <span class="service-tag">Corte láser</span>
+              <span class="service-tag">Plasma</span>
+              <span class="service-tag">Plegado CNC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="proyectos" class="section-padding projects">
+      <div class="max-w-7xl">
+        <div class="projects-header">
+          <p class="projects-label">Portfolio</p>
+          <h2 class="projects-title">
+            Proyectos que <span class="text-gradient">hablan</span>
+          </h2>
+          <p class="projects-text">
+            Cada pieza cuenta una historia. Desde cartelería para el negocio de barrio
+            hasta paneles decorativos para grandes superficies comerciales.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card span-2 wide">
+            <img src="./src/assets/project-signage.jpg" alt="Cartelería Comercial - Corplex NEA" class="project-image" loading="lazy" />
+            <div class="project-overlay">
+              <div class="project-info">
+                <span class="project-category">Señalética</span>
+                <h3 class="project-title">Cartelería Comercial</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <img src="./src/assets/project-ornamental.jpg" alt="Paneles Decorativos - Corplex" class="project-image" loading="lazy" />
+            <div class="project-overlay">
+              <div class="project-info">
+                <span class="project-category">Ornamentación</span>
+                <h3 class="project-title">Paneles Decorativos</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <img src="./src/assets/project-screen.jpg" alt="Divisores de Ambiente - Corplex" class="project-image" loading="lazy" />
+            <div class="project-overlay">
+              <div class="project-info">
+                <span class="project-category">Interiorismo</span>
+                <h3 class="project-title">Divisores de Ambiente</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card">
+            <img src="./src/assets/project-plaques.jpg" alt="Placas Numeración - Corplex" class="project-image" loading="lazy" />
+            <div class="project-overlay">
+              <div class="project-info">
+                <span class="project-category">Placas a medida</span>
+                <h3 class="project-title">Placas Numeración</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="project-card span-2 wide">
+            <img src="./src/assets/project-retail.jpg" alt="Fachada Retail - Corplex Argentina" class="project-image" loading="lazy" />
+            <div class="project-overlay">
+              <div class="project-info">
+                <span class="project-category">Arquitectura comercial</span>
+                <h3 class="project-title">Fachada Retail</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="project-card">
+            <img src="./src/assets/project-parts.jpg" alt="Piezas Especiales - Corplex Industrial" class="project-image" loading="lazy" />
+            <div class="project-overlay">
+              <div class="project-info">
+                <span class="project-category">Producción industrial</span>
+                <h3 class="project-title">Piezas Especiales</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contacto" class="section-padding">
+      <div class="max-w-7xl">
+        <div class="contact-header">
+          <p class="contact-label">Contacto</p>
+          <h2 class="contact-title">
+            Empecemos tu <span class="text-gradient">proyecto</span>
+          </h2>
+          <p class="contact-text">
+            Contanos qué tenés en mente. Diseñamos soluciones a medida para
+            negocios, comercios, estudios de arquitectura y empresas de todo el país.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor"/>
+                  <circle cx="12" cy="10" r="3" stroke="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">Ubicación</p>
+                <p class="contact-item-value">Fontana, Chaco, Argentina</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor"/>
+                  <path d="M22 6L12 13L2 6" stroke="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">Email</p>
+                <p class="contact-item-value">contacto@corplex.com.ar</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M22 16.92V19.92C22.0011 20.1986 21.9441 20.4742 21.8325 20.7294C21.7209 20.9846 21.5573 21.2137 21.3511 21.4038C21.1449 21.5939 20.9003 21.7414 20.6319 21.8374C20.3634 21.9335 20.0767 21.9761 19.79 21.962C16.7428 21.646 13.787 20.6522 11.19 19.07C8.77383 17.622 6.72534 15.5735 5.277 13.157C3.69003 10.5503 2.69661 7.58305 2.387 4.525C2.37323 4.23845 2.41613 3.95192 2.51251 3.68361C2.60888 3.4153 2.75631 3.17099 2.94561 2.96568C3.13491 2.76037 3.36203 2.59836 3.61366 2.48929C3.86529 2.38022 4.13636 2.32636 4.41 2.331H7.41C7.90035 2.32663 8.37526 2.50462 8.74121 2.82994C9.10716 3.15526 9.33791 3.60483 9.39 4.095C9.48062 4.95416 9.66561 5.80148 9.94 6.625C10.0467 6.94721 10.0334 7.30029 9.90336 7.61344C9.77332 7.92659 9.53785 8.17762 9.24 8.325L8.09 8.895C9.57366 11.4716 11.6834 13.5813 14.26 15.065L14.83 13.915C14.9774 13.6172 15.2284 13.3817 15.5416 13.2517C15.8547 13.1216 16.2078 13.1083 16.53 13.215C17.3535 13.4894 18.2009 13.6744 19.06 13.765C19.555 13.8217 20.0089 14.0573 20.3371 14.4282C20.6653 14.7991 20.8457 15.2807 20.84 15.776V16.92H22Z" stroke="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">Teléfono</p>
+                <p class="contact-item-value">+54 362 XXX-XXXX</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor"/>
+                  <path d="M2 12H22" stroke="currentColor"/>
+                  <path d="M12 2C14.5013 4.73835 15.9228 8.29203 16 12C15.9228 15.708 14.5013 19.2616 12 22C9.49872 19.2616 8.07725 15.708 8 12C8.07725 8.29203 9.49872 4.73835 12 2Z" stroke="currentColor"/>
+                </svg>
+              </div>
+              <div>
+                <p class="contact-item-label">Cobertura</p>
+                <p class="contact-item-value">NEA · Todo el país · Exportación</p>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              <p>
+                <strong>¿Proyecto urgente?</strong> Escribinos
+                directamente por WhatsApp o email. Respondemos consultas B2B en menos de 24 horas.
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Nombre *</label>
+                <input type="text" class="form-input" id="nombre" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Empresa / Negocio</label>
+                <input type="text" class="form-input" id="empresa" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email *</label>
+                <input type="email" class="form-input" id="email" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Teléfono</label>
+                <input type="tel" class="form-input" id="telefono" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Tipo de Proyecto</label>
+              <select class="form-select" id="proyecto">
+                <option value="">Seleccioná una opción</option>
+                <option value="carteleria">Cartelería & Señalética</option>
+                <option value="ornamentacion">Ornamentación & Paneles</option>
+                <option value="placas">Placas Decorativas</option>
+                <option value="arquitectura">Proyecto Arquitectónico</option>
+                <option value="industrial">Producción Industrial</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Contanos tu idea *</label>
+              <textarea class="form-textarea" id="mensaje" rows="4" placeholder="Describí tu proyecto: qué necesitás, medidas aproximadas, cantidad, plazos..."></textarea>
+            </div>
+
+            <button type="submit" class="form-submit">Enviar Consulta</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="max-w-7xl">
+        <div class="footer-content">
+          <div>
+            <div class="footer-logo">
+              <img src="./logocorplex.jpg" alt="Corplex" />
+            </div>
+            <p class="footer-text">
+              Studio de diseño industrial. Cartelería personalizada, placas decorativas
+              y ornamentación a medida. Marca del Grupo Raush.
+            </p>
+          </div>
+
+          <div class="footer-nav">
+            <span class="footer-nav-title">Navegación</span>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#proyectos">Portfolio</a>
+            <a href="#contacto">Contacto</a>
+          </div>
+
+          <div class="footer-services">
+            <span class="footer-services-title">Servicios</span>
+            <span>Cartelería personalizada NEA</span>
+            <span>Placas decorativas industriales</span>
+            <span>Ornamentación industrial</span>
+            <span>Diseño a medida para negocios</span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            © 2026 Corplex S.A.S. · Fontana, Chaco, Argentina. Todos los derechos reservados.
+          </p>
+          <p class="footer-copyright">
+            Parte del <span style="color: hsl(0 0% 85%);">Grupo Raush</span> · Desde 1973
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+      // Navbar scroll effect
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      // Mobile menu toggle
+      const mobileToggle = document.getElementById('mobileToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+
+      mobileToggle.addEventListener('click', () => {
+        mobileToggle.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+      });
+
+      // Close mobile menu on link click
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileToggle.classList.remove('active');
+          mobileMenu.classList.remove('active');
+        });
+      });
+
+      // Form submission
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const nombre = document.getElementById('nombre').value;
+        const empresa = document.getElementById('empresa').value;
+        const telefono = document.getElementById('telefono').value;
+        const proyecto = document.getElementById('proyecto').value;
+        const mensaje = document.getElementById('mensaje').value;
+
+        const subject = encodeURIComponent(`Consulta de proyecto - ${empresa || nombre}`);
+        const body = encodeURIComponent(
+          `Nombre: ${nombre}\nEmpresa: ${empresa}\nTeléfono: ${telefono}\nTipo de proyecto: ${proyecto}\n\n${mensaje}`
+        );
+
+        window.location.href = `mailto:contacto@corplex.com.ar?subject=${subject}&body=${body}`;
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
